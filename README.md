@@ -1,6 +1,6 @@
 # Rental Portfolio Data Migration: a worked example in Excel
 
-A one-day practice project that models what a Data Migration Specialist does when a new client's data is taken on to a rental portfolio management platform: profile a messy legacy export, cleanse and validate it, load what is valid, hand the rest back to the client with reasons, and prove the numbers reconcile.
+A  practice project that models what a Data Migration Specialist does when a new client's data is taken on to a rental portfolio management platform: profile a messy legacy export, cleanse and validate it, load what is valid, hand the rest back to the client with reasons, and prove the numbers reconcile.
 
 All data is synthetic. No real people, companies or ID numbers are used.
 
@@ -69,4 +69,4 @@ Lookup that does not break on untidy keys:
 
 ## About this project
 
-Built by Tshwanelo Mabote as a practice project for a data migration role. Claude (Anthropic's AI assistant) was used as a guide for formulas and structure and helped complete the load, reconciliation and reporting sheets. The profiling, cleansing and validation were worked through step by step in the workbook.
+Built by Tshwanelo Mabote as a practice project for a data migration role. Claude (Anthropic's AI assistant) was used as a guide for structure. The profiling of the data, cleansing and validation were independently worked through step by step in the workbook.

@@ -1,0 +1,44 @@
+Ref,Entity,Record,Severity,What is wrong,Original value,Action required,Client response,Status
+EX-001,Leases,L5004,Reject,Tenant not found,"Unit HV001-004; 2025-06-19 to 2027-06-18; rent R17,050.00; deposit 17050.00",Supply tenant record,,Open
+EX-002,Leases,L5005,Reject,End before start,"Unit HV001-005; 2025-08-22 to 23 Aug 2024; rent R 13 350.00; deposit R13,350.00",Confirm correct dates,,Open
+EX-003,Leases,L5012,Reject,Rent zero or negative,Unit HV001-014; 16/03/2026 to 15 Mar 2028; rent -8500; deposit 11350.00,Confirm correct rent,,Open
+EX-004,Leases,L5013,Reject,End before start,Unit HV001-015; 2027-02-13 to 2026-02-14; rent R 20 850.00; deposit R 41 700.00,Confirm correct dates,,Open
+EX-005,Leases,L5029,Reject,Rent zero or negative,"Unit HV002-013; 06/01/2026 to 05 Jan 2027; rent 0; deposit R16,900.00",Confirm correct rent,,Open
+EX-006,Leases,L5077,Reject,Tenant not found,Unit HV007-S01; 2026-06-23 to 2029-06-22; rent R 30 500.00; deposit 30500,Supply tenant record,,Open
+EX-007,Leases,L5078,Reject,End before start,Unit HV007-S03; 2027-02-02 to 03/02/2026; rent 22837.50; deposit R 21 750.00,Confirm correct dates,,Open
+EX-008,Leases,L5149,Reject,Overlaps earlier lease,"Unit HV005-010; 14 Sep 2026 to 15/02/2030; rent 9642; deposit R10,150.00",Confirm which lease is valid,,Open
+EX-009,Leases,L5150,Reject,Overlaps earlier lease,"Unit HV012-S09; 2025-04-17 to 18/09/2026; rent R 28 087.50; deposit R26,750.00",Confirm which lease is valid,,Open
+EX-010,Leases,L5151,Reject,Overlaps earlier lease,"Unit HV011-001; 03/11/2026 to 06 Apr 2030; rent R12,350.00; deposit R12,350.00",Confirm which lease is valid,,Open
+EX-011,Leases,L5152,Reject,Unit not found,Unit HV003-973; 2025-06-01 to 2026-05-31; rent 9500; deposit R 9 500.00,Confirm correct unit,,Open
+EX-012,Leases,L5153,Reject,Unit not found,Unit HV001-947; 2025-06-01 to 2026-05-31; rent 9500; deposit R 9 500.00,Confirm correct unit,,Open
+EX-013,Leases,L5154,Reject,Unit not found,Unit HV006-923; 2025-06-01 to 2026-05-31; rent 9500.00; deposit 9500,Confirm correct unit,,Open
+EX-014,Balances,L5004,Reject,Lease is held,Lease L5004; closing balance R 0.00,Resolves when the held lease is fixed,,Open
+EX-015,Balances,L5005,Reject,Lease is held,Lease L5005; closing balance -R 13 350.00,Resolves when the held lease is fixed,,Open
+EX-016,Balances,L5012,Reject,Lease is held,Lease L5012; closing balance R 0.00,Resolves when the held lease is fixed,,Open
+EX-017,Balances,L5013,Reject,Lease is held,Lease L5013; closing balance 0.00,Resolves when the held lease is fixed,,Open
+EX-018,Balances,L5029,Reject,Lease is held,Lease L5029; closing balance 0.00,Resolves when the held lease is fixed,,Open
+EX-019,Balances,L5059,Reject,Balance missing,Lease L5059; closing balance (blank),Supply closing balance,,Open
+EX-020,Balances,L5064,Reject,Balance missing,Lease L5064; closing balance (blank),Supply closing balance,,Open
+EX-021,Balances,L5077,Reject,Lease is held,Lease L5077; closing balance 9150.00,Resolves when the held lease is fixed,,Open
+EX-022,Balances,L5078,Reject,Lease is held,Lease L5078; closing balance 0.00,Resolves when the held lease is fixed,,Open
+EX-023,Balances,L5123,Reject,Balance missing,Lease L5123; closing balance (blank),Supply closing balance,,Open
+EX-024,Balances,L5149,Reject,Lease is held,Lease L5149; closing balance 0.00,Resolves when the held lease is fixed,,Open
+EX-025,Balances,L5150,Reject,Lease is held,Lease L5150; closing balance -R 5 617.50,Resolves when the held lease is fixed,,Open
+EX-026,Balances,L5151,Reject,Lease is held,Lease L5151; closing balance R 37 050.00,Resolves when the held lease is fixed,,Open
+EX-027,Balances,L5152,Reject,Lease is held,Lease L5152; closing balance R 0.00,Resolves when the held lease is fixed,,Open
+EX-028,Balances,L5153,Reject,Lease is held,Lease L5153; closing balance 0.00,Resolves when the held lease is fixed,,Open
+EX-029,Balances,L5154,Reject,Lease is held,Lease L5154; closing balance R 28 500.00,Resolves when the held lease is fixed,,Open
+EX-030,Balances,L9317,Reject,Lease not found,Lease L9317; closing balance 1251.00,"Confirm lease, or write off the balance",,Open
+EX-031,Balances,L9922,Reject,Lease not found,Lease L9922; closing balance 2693.00,"Confirm lease, or write off the balance",,Open
+EX-032,Leases,L5038,Warn,Deposit missing,Unit HV003-S06; 2026-06-20 to 2028-06-19; rent 10450.00; deposit (blank),Confirm deposit held,,Open
+EX-033,Leases,L5044,Warn,Deposit missing,Unit HV003-S12; 2025-10-24 to 2027-10-23; rent 15675; deposit (blank),Confirm deposit held,,Open
+EX-034,Leases,L5064,Warn,Deposit missing,"Unit HV005-006; 28 Feb 2025 to 27/02/2026; rent R10,600.00; deposit (blank)",Confirm deposit held,,Open
+EX-035,Leases,L5090,Warn,Deposit missing,"Unit HV008-005; 2025-08-15 to 14 Aug 2027; rent R8,300.00; deposit (blank)",Confirm deposit held,,Open
+EX-036,Leases,L5094,Warn,Deposit missing,Unit HV008-009; 11 Mar 2024 to 2025-03-10; rent 13755.00; deposit (blank),Confirm deposit held,,Open
+EX-037,Leases,L5096,Warn,Deposit missing,Unit HV009-002; 2025-10-28 to 27/10/2028; rent 8170.00; deposit (blank),Confirm deposit held,,Open
+EX-038,Leases,L5115,Warn,Deposit missing,Unit HV010-009; 2025-12-19 to 2026-12-18; rent 18572.50; deposit (blank),Confirm deposit held,,Open
+EX-039,Leases,L5137,Warn,Deposit missing,Unit HV012-S01; 15/08/2025 to 14/08/2026; rent R 19 750.00; deposit (blank),Confirm deposit held,,Open
+EX-040,Leases,L5139,Warn,Deposit missing,"Unit HV012-S05; 2026-05-26 to 25/05/2028; rent R24,225.00; deposit (blank)",Confirm deposit held,,Open
+EX-041,Leases,L5155,Warn,Active lease on vacant unit,"Unit HV008-001; 2025-09-01 to 31/08/2027; rent R19,300.00; deposit R19,300.00",Confirm occupancy status,,Open
+EX-042,Leases,L5156,Warn,Active lease on vacant unit,"Unit HV004-006; 01/09/2025 to 31 Aug 2027; rent R 17 850.00; deposit R17,850.00",Confirm occupancy status,,Open
+EX-043,Leases,L5157,Warn,Active lease on vacant unit,Unit HV004-002; 01/09/2025 to 2027-08-31; rent 7600.00; deposit R 7 600.00,Confirm occupancy status,,Open

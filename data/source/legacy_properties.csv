@@ -1,0 +1,13 @@
+Prop_Code,Prop_Name,Street,Suburb,City,Province,Postal,Prop_Type,Owner_Entity
+HV001,Harbour View Apartments,12 Beach Rd,Sea Point,Cape Town,Western Cape,8005,Residential,Harbourview Property Group (Pty) Ltd
+HV002,Kloof Street Lofts,88 Kloof St,Gardens,Cape Town,WC,8001,Residential,Harbourview Property Group (Pty) Ltd
+hv003 ,Bree Street Offices,41 Bree St,City Bowl,Cape Town,Western Cape,8001,Commercial,Harbourview Property Group (Pty) Ltd
+HV004,Mowbray Court,7 Main Rd,Mowbray,Cape Town,Western Cape,7700,Residential,Harbourview Property Group (Pty) Ltd
+HV005,Claremont Gardens,23 Protea Rd,Claremont,Cape Town,W Cape,7708,Residential,Harbourview Property Group (Pty) Ltd
+HV006,Woodstock Exchange Annex,66 Albert Rd,Woodstock,Cape Town,Western Cape,7925,Mixed Use,Harbourview Property Group (Pty) Ltd
+hv007 ,Bellville Business Park,5 Voortrekker Rd,Bellville,Cape Town,Western Cape,7530,Commercial,Harbourview Property Group (Pty) Ltd
+HV008,Stellenbosch Square,19 Dorp St,Stellenbosch,Stellenbosch,Western Cape,,Residential,Harbourview Property Group (Pty) Ltd
+HV009,Somerset West Villas,3 Main Rd,Somerset West,Cape Town,Western Cape,7130,Residential,Harbourview Property Group (Pty) Ltd
+HV010,Rondebosch Terrace,14 Belmont Rd,Rondebosch,Cape Town,W Cape,7700,Residential,Harbourview Property Group (Pty) Ltd
+HV011,Table View Heights,101 Blaauwberg Rd,Table View,Cape Town,Western Cape,744,Residential,Harbourview Property Group (Pty) Ltd
+HV012,Durbanville Retail Centre,2 Wellington Rd,Durbanville,Cape Town,Western Cape,7550,Commercial,Harbourview Property Group (Pty) Ltd
